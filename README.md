@@ -29,7 +29,7 @@ Want to run or deploy this yourself? It's simple:
 4. **Install dependencies:**
    ```bash
    npm install
-5. **Run it using PowerShell:**
+5. **Run it using PowerShell or any terminal:**
    ```bash
    $env:NODE_ENV="production"
    npx tsx server.ts
