@@ -1,5 +1,5 @@
 
-<img width="227" height="74" alt="image" src="https://github.com/user-attachments/assets/26495d2f-8242-4f0f-990b-3abe251fdc9f" />
+<img width="230" height="69" alt="image" src="https://github.com/user-attachments/assets/0e4e1a01-b70b-4d7f-b10e-424a7299d8b3" />
 
 
 A lightweight, web-based Remote Desktop platform built with **Google AI Studio**. 
