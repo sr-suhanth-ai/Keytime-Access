@@ -33,4 +33,4 @@ Want to run or deploy this yourself? It's simple:
    ```bash
    $env:NODE_ENV="production"
    npx tsx server.ts
-Unfortunately, this doesn't run on Cloudflare Workers because it needs a backend and you have to point your DNS to your domain.
+Unfortunately, this doesn't run on Cloudflare Workers because it needs a backend and you have to point your server IP to your domain's DNS.
