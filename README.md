@@ -24,11 +24,12 @@ Getting Started
 Want to run or deploy this yourself? It's simple:
 
 1. **Download** the project `.zip` file from github and extract it.
-2. **Open a terminal** inside the extracted project folder.
-3. **Install dependencies:**
+2. Make sure you have NodeJS installed (If it's not installed use this URL to download it "https://nodejs.org/en/download"
+3. **Open a terminal** inside the extracted project folder.
+4. **Install dependencies:**
    ```bash
    npm install
-4. **Run it:**
+5. **Run it:**
    ```bash
    $env:NODE_ENV="production"
    npx tsx server.ts
