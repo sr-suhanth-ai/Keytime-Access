@@ -1,0 +1,6 @@
+{
+  "name": "Keytime Access — Keytime Systems",
+  "description": "Secure remote desktop gateway portal by Keytime Systems with multi-user accounts, encrypted credential storage, browser-based RDP/SSH access, and custom branding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

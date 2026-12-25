@@ -1,0 +1,50 @@
+services:
+  # Apache Guacamole daemon: converts real RDP (port 3389) into live desktop pixels
+  guacd:
+    image: guacamole/guacd:latest
+    restart: unless-stopped
+    networks:
+      - rdp-net
+
+  # Keytime Access portal + custom branding + integrated /ws/guac RDP pixel bridge
+  keytime-access:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      GUACD_HOST: guacd
+      GUACD_PORT: 4822
+      ALLOW_PRIVATE_RDP_TARGETS: "true"
+      GATEWAY_ADMIN_USERNAME: ${GATEWAY_ADMIN_USERNAME:-}
+      GATEWAY_ADMIN_PASSWORD: ${GATEWAY_ADMIN_PASSWORD:-}
+      SESSION_SECRET: ${SESSION_SECRET:-}
+    ports:
+      - "3000:3000"
+    volumes:
+      - keytime-data:/app/data
+    depends_on:
+      - guacd
+    networks:
+      - rdp-net
+
+  # Cloudflare Tunnel: outbound-only encrypted tunnel pointing straight at Keytime Access
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    restart: unless-stopped
+    command: tunnel --no-autoupdate run
+    environment:
+      TUNNEL_TOKEN: ${CLOUDFLARE_TUNNEL_TOKEN}
+    depends_on:
+      - keytime-access
+    networks:
+      - rdp-net
+
+volumes:
+  keytime-data:
+
+networks:
+  rdp-net:
+    driver: bridge
