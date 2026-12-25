@@ -30,4 +30,5 @@ Want to run or deploy this yourself? It's simple:
    npm install
 4. **Run it:**
    ```bash
-   npm run
+   $env:NODE_ENV="production"
+   npx tsx server.ts
