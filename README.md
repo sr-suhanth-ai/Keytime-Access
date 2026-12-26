@@ -23,13 +23,16 @@ Getting Started
 
 Want to run or deploy this yourself? It's simple:
 
-1. **Download** the project `.zip` file from github and extract it.
-2. Make sure you have NodeJS installed (If it's not installed use this URL to download it https://nodejs.org/en/download)
-3. **Open a terminal** inside the extracted project folder.
-4. **Install dependencies:**
+1. **Download** the project file from the Releases tab or Clone the repo using git and extract it.
+2. **Any Doubt**If you have any doubt if being a virus you can check it in VirusTotal by the zip or the  
+sha256:bd810203a642ddeebcd3e1efcc1845665dd986622effc9bd8fac152ea377cae0
+
+3. Make sure you have NodeJS installed (If it's not installed use this URL to download it https://nodejs.org/en/download)
+4. **Open a terminal** inside the extracted project folder.
+5. **Install dependencies:**
    ```bash
    npm install
-5. **Run it using PowerShell or any terminal:**
+6. **Run it using PowerShell or any terminal:**
    ```bash
    $env:NODE_ENV="production"
    npx tsx server.ts
