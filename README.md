@@ -24,7 +24,7 @@ Getting Started
 Want to run or deploy this yourself? It's simple:
 
 1. **Download** the project file from the Releases tab or Clone the repo using git and extract it.
-2. **Any Doubt**If you have any doubt if being a virus you can check it in VirusTotal by the zip or the  
+2. **Any Doubt** If you have any doubt if being a virus you can check it in VirusTotal by the zip or the  
 sha256:bd810203a642ddeebcd3e1efcc1845665dd986622effc9bd8fac152ea377cae0
 
 3. Make sure you have NodeJS installed (If it's not installed use this URL to download it https://nodejs.org/en/download)
