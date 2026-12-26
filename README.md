@@ -2,8 +2,9 @@
 <img width="230" height="69" alt="image" src="https://github.com/user-attachments/assets/0e4e1a01-b70b-4d7f-b10e-424a7299d8b3" />
 
 
-A lightweight, web-based Remote Desktop platform built with **Google AI Studio**. 
+A lightweight, web-based Remote Desktop platform built with **Google AI Studio**.
 
+Some of the fixes are fixed by Claude.
 No extra third-party software or client installations are required—just this app and Windows' built-in **Microsoft Remote Desktop (RDP)** option enabled!
 
 Features
