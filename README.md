@@ -5,6 +5,7 @@
 A lightweight, web-based Remote Desktop platform built with **Google AI Studio**.
 
 Some of the fixes are fixed by Claude.
+
 No extra third-party software or client installations are required—just this app and Windows' built-in **Microsoft Remote Desktop (RDP)** option enabled!
 
 Features
